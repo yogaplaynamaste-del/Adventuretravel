@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: little-adventures-planner
+    runtime: node
+    plan: free
+    buildCommand: npm install --ignore-scripts
+    startCommand: npm start
+    healthCheckPath: /api/status
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: MAX_DAILY_PLACES_CALLS
+        value: 100
