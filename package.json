@@ -1,0 +1,1 @@
+{"name":"little-adventures-planner","version":"2.0.0","private":true,"description":"Mobile-first family itinerary planner prototype","scripts":{"start":"node server.js","test":"node tests/test_engine.js && node tests/test_api.js"},"engines":{"node":">=22"},"license":"UNLICENSED"}
